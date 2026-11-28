@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+graphify-out/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.log
+backup*.sql
+*.dump
+.idea/
+.vscode/
+.DS_Store
