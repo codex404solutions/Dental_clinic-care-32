@@ -1,4 +1,4 @@
-# 📁 Tmplt
+# 📁 Dental Clinic Care 32
 
 ---
 
@@ -30,11 +30,11 @@
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/codex404solutions/tmplt.git
+   git clone https://github.com/codex404solutions/Dental_clinic-care-32.git
 
 2. Change Directroy
    ```bash
-   cd tmplt
+   cd Dental_clinic-care-32
 
 3. Run the setup script (Windows only):
    ```bash
