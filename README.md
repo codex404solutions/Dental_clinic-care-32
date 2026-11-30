@@ -18,8 +18,88 @@
 <!-- TREE_START -->
 ```
 ├── README.md
+├── care32_website_documentation
+│   ├── ARCHITECTURE.md
+│   ├── DATABASE.md
+│   ├── DESIGN.md
+│   ├── DEVELOPMENT_PROMPT.md
+│   ├── MEMORY.md
+│   ├── PRD.md
+│   ├── RULES.md
+│   ├── SECURITY.md
+│   ├── TASKS.md
+│   └── prompt.md
 ├── setup.bat
-└── update_tree.py
+├── update_tree.py
+└── website
+    ├── AGENTS.md
+    ├── README.md
+    ├── eslint.config.mjs
+    ├── next.config.ts
+    ├── package-lock.json
+    ├── package.json
+    ├── public
+    │   ├── file.svg
+    │   ├── globe.svg
+    │   ├── images
+    │   │   ├── clinic-interior.jpg
+    │   │   ├── doctor-neha.jpg
+    │   │   ├── doctor-prakash.jpg
+    │   │   ├── hero-dental-3d.jpg
+    │   │   ├── implant-care-3d.jpg
+    │   │   ├── preventive-care-3d.jpg
+    │   │   ├── smile-care.jpg
+    │   │   └── sterilization-tech.jpg
+    │   ├── next.svg
+    │   ├── vercel.svg
+    │   └── window.svg
+    ├── src
+    │   ├── app
+    │   │   ├── about
+    │   │   │   └── page.tsx
+    │   │   ├── api
+    │   │   │   ├── appointments
+    │   │   │   │   └── route.ts
+    │   │   │   └── callback
+    │   │   │       └── route.ts
+    │   │   ├── book
+    │   │   │   └── page.tsx
+    │   │   ├── contact
+    │   │   │   └── page.tsx
+    │   │   ├── disclaimer
+    │   │   │   └── page.tsx
+    │   │   ├── doctors
+    │   │   │   └── page.tsx
+    │   │   ├── favicon.ico
+    │   │   ├── globals.css
+    │   │   ├── layout.tsx
+    │   │   ├── page.tsx
+    │   │   ├── patient-information
+    │   │   │   └── page.tsx
+    │   │   ├── privacy
+    │   │   │   └── page.tsx
+    │   │   ├── robots.ts
+    │   │   ├── sitemap.ts
+    │   │   └── treatments
+    │   │       ├── [slug]
+    │   │       │   └── page.tsx
+    │   │       └── page.tsx
+    │   ├── components
+    │   │   ├── AppointmentBooking.tsx
+    │   │   ├── CallbackForm.tsx
+    │   │   ├── ClinicFaq.tsx
+    │   │   ├── Footer.tsx
+    │   │   ├── Header.tsx
+    │   │   ├── Interactive3DTooth.tsx
+    │   │   ├── Reveal.tsx
+    │   │   ├── TreatmentDetailClient.tsx
+    │   │   └── TreatmentSlider.tsx
+    │   ├── context
+    │   │   └── LanguageContext.tsx
+    │   └── data
+    │       ├── clinic.ts
+    │       └── translations.ts
+    └── tsconfig.json
 ```
 <!-- TREE_END -->
 
