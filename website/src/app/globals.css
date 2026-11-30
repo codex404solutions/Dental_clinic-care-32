@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+:root {
+  --color-navy-950: #06182c;
+  --color-navy-900: #0b2545;
+  --color-navy-700: #1e3a5f;
+  --color-teal-600: #0d9488;
+  --color-teal-700: #0f766e;
+  --color-teal-100: #ccfbf1;
+  --color-cyan-500: #06b6d4;
+  --color-cyan-100: #cffafe;
+  --color-sky-50: #f0f9ff;
+  --color-mint-50: #ecfdf5;
+  --color-amber-500: #f59e0b;
+  --color-amber-100: #fef3c7;
+  --color-coral-500: #f43f5e;
+  --color-white: #ffffff;
+  --color-ink: #0f172a;
+  --color-muted: #475569;
+  --color-border: #dbeafe;
+  --color-warm-accent: #f59e0b;
+  --color-danger: #be123c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-white);
+    color: var(--color-ink);
+    font-family: var(--font-manrope), var(--font-noto-bengali), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    color: var(--color-navy-900);
+    line-height: 1.2;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-teal-600);
+    outline-offset: 2px;
+  }
+}
+
+.hero-mesh {
+  background-color: #f0f9ff;
+  background-image:
+    radial-gradient(at 8% 12%, rgba(6, 182, 212, 0.16) 0px, transparent 50%),
+    radial-gradient(at 88% 18%, rgba(13, 148, 136, 0.14) 0px, transparent 48%),
+    radial-gradient(at 72% 88%, rgba(245, 158, 11, 0.1) 0px, transparent 45%);
+}
+
+.booking-mesh {
+  background-color: #06182c;
+  background-image:
+    radial-gradient(at 12% 15%, rgba(6, 182, 212, 0.22) 0px, transparent 52%),
+    radial-gradient(at 88% 85%, rgba(13, 148, 136, 0.24) 0px, transparent 52%);
+}
+
+.perspective-stage {
+  perspective: 1100px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-gentle-float {
+    animation: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.container-page {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 768px) {
+  .container-page {
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
+  }
+}
